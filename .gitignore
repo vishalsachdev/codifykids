@@ -1,0 +1,4 @@
+
+
+# Local sensitive artifacts; do not publish.
+/internal/session-archive.md
